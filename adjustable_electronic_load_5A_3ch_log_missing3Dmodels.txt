@@ -1,0 +1,57 @@
+Can not find model defined with enviroment variable:
+${KICAD6_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P2.50mm.step
+Can not find model defined with enviroment variable:
+${KICAD6_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D5.0mm_P2.50mm.step
+Can not find model defined with enviroment variable:
+${KICAD6_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-8_W7.62mm.step
+Can not find model defined with enviroment variable:
+${KICAD6_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-8_W7.62mm.step
+Can not find model defined with enviroment variable:
+${KICAD6_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-8_W7.62mm.step
+Can not find model defined with enviroment variable:
+${KICAD6_3DMODEL_DIR}/Potentiometer_THT.3dshapes/Potentiometer_Bourns_3386P_Vertical.step
+Can not find model defined with enviroment variable:
+${KICAD6_3DMODEL_DIR}/Potentiometer_THT.3dshapes/Potentiometer_Bourns_3386P_Vertical.step
+Can not find model defined with enviroment variable:
+${KICAD6_3DMODEL_DIR}/Potentiometer_THT.3dshapes/Potentiometer_Bourns_3386P_Vertical.step
+Can not find model defined with enviroment variable:
+${KICAD6_3DMODEL_DIR}/LED_THT.3dshapes/LED_D3.0mm.step
+Can not find model defined with enviroment variable:
+${KICAD6_3DMODEL_DIR}/LED_THT.3dshapes/LED_D3.0mm.step
+Can not find model defined with enviroment variable:
+${KICAD6_3DMODEL_DIR}/LED_THT.3dshapes/LED_D3.0mm.step
+Can not find model defined with enviroment variable:
+${KICAD6_3DMODEL_DIR}/LED_THT.3dshapes/LED_D3.0mm.step
+Can not find model defined with enviroment variable:
+${KICAD6_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P2.50mm.step
+Can not find model defined with enviroment variable:
+${KICAD6_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P2.50mm.step
+Can not find model defined with enviroment variable:
+${KICAD6_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P2.50mm.step
+Can not find model defined with enviroment variable:
+${KICAD6_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P2.50mm.step
+Can not find model defined with enviroment variable:
+${KICAD6_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D5.0mm_P2.50mm.step
+Can not find model defined with enviroment variable:
+${KICAD6_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D5.0mm_P2.50mm.step
+Can not find model defined with enviroment variable:
+${KICAD6_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P2.50mm.step
+Can not find model defined with enviroment variable:
+${KICAD6_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P2.50mm.step
+Can not find model defined with enviroment variable:
+${KICAD6_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P2.50mm.step
+Can not find model defined with enviroment variable:
+${KICAD6_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P2.50mm.step
+Can not find model defined with enviroment variable:
+${KICAD6_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D5.0mm_P2.50mm.step
+Can not find model defined with enviroment variable:
+${KICAD6_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P2.50mm.step
+Can not find model defined with enviroment variable:
+${KICAD6_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P2.50mm.step
+Can not find model defined with enviroment variable:
+${KICAD6_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P2.50mm.step
+Can not find model defined with enviroment variable:
+${KICAD6_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D5.0mm_P2.50mm.step
+Can not find model defined with enviroment variable:
+${KICAD6_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D5.0mm_P2.50mm.step
+[('REF**', '/usr/share/kicad/3dmodels/Connector_Wire.3dshapes/SolderWire-0.25sqmm_1x01_D0.65mm_OD1.7mm.step'), ('RV1', '/usr/share/kicad/3dmodels/Connector_Wire.3dshapes/SolderWire-0.5sqmm_1x03_P4.6mm_D0.9mm_OD2.1mm.step'), ('C3', '${KICAD6_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P2.50mm.step'), ('C7', '${KICAD6_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D5.0mm_P2.50mm.step'), ('REF**', '/usr/share/kicad/3dmodels/Connector_Wire.3dshapes/SolderWire-0.25sqmm_1x01_D0.65mm_OD1.7mm.step'), ('REF**', '/usr/share/kicad/3dmodels/Connector_Wire.3dshapes/SolderWire-0.25sqmm_1x01_D0.65mm_OD1.7mm.step'), ('REF**', '/usr/share/kicad/3dmodels/Connector_Wire.3dshapes/SolderWire-0.25sqmm_1x01_D0.65mm_OD1.7mm.step'), ('REF**', '/usr/share/kicad/3dmodels/Connector_Wire.3dshapes/SolderWire-0.25sqmm_1x01_D0.65mm_OD1.7mm.step'), ('U6', '${KICAD6_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-8_W7.62mm.step'), ('U5', '/usr/share/kicad/3dmodels/Converter_DCDC.3dshapes/Converter_DCDC_TRACO_TRA3-xxxx_THT.step'), ('U4', '${KICAD6_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-8_W7.62mm.step'), ('U3', '/usr/share/kicad/3dmodels/Converter_DCDC.3dshapes/Converter_DCDC_TRACO_TRA3-xxxx_THT.step'), ('U2', '${KICAD6_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-8_W7.62mm.step'), ('U1', '/usr/share/kicad/3dmodels/Converter_DCDC.3dshapes/Converter_DCDC_TRACO_TRA3-xxxx_THT.step'), ('RV3', '/usr/share/kicad/3dmodels/Connector_Wire.3dshapes/SolderWire-0.5sqmm_1x03_P4.6mm_D0.9mm_OD2.1mm.step'), ('RV2', '/usr/share/kicad/3dmodels/Connector_Wire.3dshapes/SolderWire-0.5sqmm_1x03_P4.6mm_D0.9mm_OD2.1mm.step'), ('R24', '${KICAD6_3DMODEL_DIR}/Potentiometer_THT.3dshapes/Potentiometer_Bourns_3386P_Vertical.step'), ('R15', '${KICAD6_3DMODEL_DIR}/Potentiometer_THT.3dshapes/Potentiometer_Bourns_3386P_Vertical.step'), ('R6', '${KICAD6_3DMODEL_DIR}/Potentiometer_THT.3dshapes/Potentiometer_Bourns_3386P_Vertical.step'), ('J22', '/usr/share/kicad/3dmodels/Connector_Wire.3dshapes/SolderWire-0.5sqmm_1x01_D0.9mm_OD2.1mm_Relief.step'), ('J21', '/usr/share/kicad/3dmodels/Connector_Wire.3dshapes/SolderWire-0.5sqmm_1x01_D0.9mm_OD2.1mm_Relief.step'), ('J20', '/usr/share/kicad/3dmodels/Connector_Wire.3dshapes/SolderWire-0.5sqmm_1x01_D0.9mm_OD2.1mm_Relief.step'), ('J19', '/usr/share/kicad/3dmodels/Connector_Wire.3dshapes/SolderWire-0.5sqmm_1x01_D0.9mm_OD2.1mm_Relief.step'), ('J18', '/usr/share/kicad/3dmodels/Connector_Wire.3dshapes/SolderWire-0.5sqmm_1x03_P4.6mm_D0.9mm_OD2.1mm.step'), ('J17', '/usr/share/kicad/3dmodels/Connector_Wire.3dshapes/SolderWire-0.5sqmm_1x03_P4.6mm_D0.9mm_OD2.1mm.step'), ('J16', '/usr/share/kicad/3dmodels/Connector_Wire.3dshapes/SolderWire-0.5sqmm_1x02_P4.6mm_D0.9mm_OD2.1mm.step'), ('J15', '/usr/share/kicad/3dmodels/Connector_Wire.3dshapes/SolderWire-0.5sqmm_1x01_D0.9mm_OD2.1mm_Relief.step'), ('J14', '/usr/share/kicad/3dmodels/Connector_Wire.3dshapes/SolderWire-0.5sqmm_1x01_D0.9mm_OD2.1mm_Relief.step'), ('J13', '/usr/share/kicad/3dmodels/Connector_Wire.3dshapes/SolderWire-0.5sqmm_1x01_D0.9mm_OD2.1mm_Relief.step'), ('J12', '/usr/share/kicad/3dmodels/Connector_Wire.3dshapes/SolderWire-0.5sqmm_1x01_D0.9mm_OD2.1mm_Relief.step'), ('J11', '/usr/share/kicad/3dmodels/Connector_Wire.3dshapes/SolderWire-0.5sqmm_1x03_P4.6mm_D0.9mm_OD2.1mm.step'), ('J10', '/usr/share/kicad/3dmodels/Connector_Wire.3dshapes/SolderWire-0.5sqmm_1x03_P4.6mm_D0.9mm_OD2.1mm.step'), ('J9', '/usr/share/kicad/3dmodels/Connector_Wire.3dshapes/SolderWire-0.5sqmm_1x02_P4.6mm_D0.9mm_OD2.1mm.step'), ('J8', '/usr/share/kicad/3dmodels/Connector_Wire.3dshapes/SolderWire-0.5sqmm_1x01_D0.9mm_OD2.1mm_Relief.step'), ('J7', '/usr/share/kicad/3dmodels/Connector_Wire.3dshapes/SolderWire-0.5sqmm_1x01_D0.9mm_OD2.1mm_Relief.step'), ('J6', '/usr/share/kicad/3dmodels/Connector_Wire.3dshapes/SolderWire-0.5sqmm_1x01_D0.9mm_OD2.1mm_Relief.step'), ('J5', '/usr/share/kicad/3dmodels/Connector_Wire.3dshapes/SolderWire-0.5sqmm_1x01_D0.9mm_OD2.1mm_Relief.step'), ('J4', '/usr/share/kicad/3dmodels/Connector_Wire.3dshapes/SolderWire-0.5sqmm_1x03_P4.6mm_D0.9mm_OD2.1mm.step'), ('J3', '/usr/share/kicad/3dmodels/Connector_Wire.3dshapes/SolderWire-0.5sqmm_1x03_P4.6mm_D0.9mm_OD2.1mm.step'), ('J2', '/usr/share/kicad/3dmodels/Connector_Wire.3dshapes/SolderWire-0.5sqmm_1x02_P4.6mm_D0.9mm_OD2.1mm.step'), ('D4', '${KICAD6_3DMODEL_DIR}/LED_THT.3dshapes/LED_D3.0mm.step'), ('D3', '${KICAD6_3DMODEL_DIR}/LED_THT.3dshapes/LED_D3.0mm.step'), ('D2', '${KICAD6_3DMODEL_DIR}/LED_THT.3dshapes/LED_D3.0mm.step'), ('D1', '${KICAD6_3DMODEL_DIR}/LED_THT.3dshapes/LED_D3.0mm.step'), ('C18', '${KICAD6_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P2.50mm.step'), ('C17', '${KICAD6_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P2.50mm.step'), ('C16', '${KICAD6_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P2.50mm.step'), ('C15', '${KICAD6_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P2.50mm.step'), ('C14', '${KICAD6_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D5.0mm_P2.50mm.step'), ('C13', '${KICAD6_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D5.0mm_P2.50mm.step'), ('C12', '${KICAD6_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P2.50mm.step'), ('C11', '${KICAD6_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P2.50mm.step'), ('C10', '${KICAD6_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P2.50mm.step'), ('C9', '${KICAD6_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P2.50mm.step'), ('C8', '${KICAD6_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D5.0mm_P2.50mm.step'), ('C6', '${KICAD6_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P2.50mm.step'), ('C5', '${KICAD6_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P2.50mm.step'), ('C4', '${KICAD6_3DMODEL_DIR}/Capacitor_THT.3dshapes/C_Disc_D5.0mm_W2.5mm_P2.50mm.step'), ('C2', '${KICAD6_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D5.0mm_P2.50mm.step'), ('C1', '${KICAD6_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D5.0mm_P2.50mm.step')]
